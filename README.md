@@ -9,6 +9,7 @@
   - Android、Linux
   - [SimpleUI 界面优化插件](https://github.com/doctorhetfield-cmd/simpleui.koplugin) 原生是文件夹的目录，没书架，这提供书架视图
   - [Ink Away 手写插件](https://github.com/EmirErtorer/ink-away.koplugin)，手写笔迹可直接锚定文字，随文字重新排版，不局限于固定版式的 PDF
+  - [AnnotationSync 同步插件](https://github.com/dani84bs/AnnotationSync.koplugin) 官方 webdav 只是浏览文件，不提供同步，本插件提供阅读数据同步
 - 静读天下
   - Android，简单易用，功能强大，闭源安卓阅读器首选
 - Readest
