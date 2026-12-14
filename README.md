@@ -5,15 +5,19 @@
 ## 阅读器推荐
 
 - KOReader
-  - 墨水屏体验，开源插件多，稍复杂（推荐）
-  - android、linux
+  - 墨水屏阅读体验好，开源，插件丰富，使用稍复杂（推荐）
+  - Android、Linux
+  - [SimpleUI 界面优化插件](https://github.com/doctorhetfield-cmd/simpleui.koplugin) 原生是文件夹的目录，没书架，这提供书架视图
+  - [Ink Away 手写插件](https://github.com/EmirErtorer/ink-away.koplugin)，手写笔迹可直接锚定文字，随文字重新排版，不局限于固定版式的 PDF
 - 静读天下
-  - android，简单，功能强大
-- readest
-  - 开源跨平台，web技术栈，稍微有点页面感
+  - Android，简单易用，功能强大，闭源安卓阅读器首选
+- Readest
+  - 开源、跨平台，采用 Web 技术栈，稍有网页感
 - 微信阅读
-  - 排版引擎好和书籍量大，找书可以用他先大致浏览，之后去zlib
- 
+  - 排版引擎优秀，书籍资源丰富，找书时可以先大致浏览，再去 Z-Library 查找
+
 ## 书籍编辑
 
-- calibre
+- Calibre
+
+个人不建议使用 Calibre 作为书籍管理工具，反而徒增复杂度。直接通过文件夹管理书籍，更简单，也方便分享、转存和备份。
