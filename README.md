@@ -5,7 +5,7 @@
 ## 阅读器推荐
 
 - KOReader
-  - 墨水屏风格，开源，插件丰富，使用稍复杂（推荐）
+  - 墨水屏风格，开源，插件丰富，使用稍复杂但上手后整体反而有种简单感（推荐）
   - Android、Linux
   - [SimpleUI 界面优化插件](https://github.com/doctorhetfield-cmd/simpleui.koplugin) 原生是文件夹的目录，没书架，这提供书架视图
   - [Ink Away 手写插件](https://github.com/EmirErtorer/ink-away.koplugin)，手写笔迹可直接锚定文字，随文字重新排版，不局限于固定版式的 PDF
